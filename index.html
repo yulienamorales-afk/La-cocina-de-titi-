@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Cocina de Titi - Jacksonville</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff8f0;
+            color: #333;
+        }
+        header {
+            background-color: #ff7043;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.2em;
+        }
+        header p {
+            margin: 10px 0 0 0;
+            font-size: 1.2em;
+        }
+        .productos {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 30px 20px;
+            gap: 20px;
+        }
+        .producto {
+            background-color: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            width: 300px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .producto:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+        }
+        .producto img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .producto h3 {
+            margin: 15px 0 5px 0;
+            font-size: 1.3em;
+        }
+        .producto p {
+            margin: 5px 0;
+            font-size: 1em;
+        }
+        .precio {
+            color: #ff7043;
+            font-weight: bold;
+            font-size: 1.1em;
+            margin-bottom: 15px;
+        }
+        footer {
+            background-color: #ff7043;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+        a {
+            color: white;
+            text-decoration: none;
+        }
+        .whatsapp-button {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #25D366;
+            color: white;
+            padding: 15px 20px;
+            border-radius: 50px;
+            font-size: 1.1em;
+            text-decoration: none;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            transition: transform 0.2s;
+        }
+        .whatsapp-button:hover {
+            transform: scale(1.1);
+        }
+        .menu-title {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 1.8em;
+            color: #ff7043;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>La Cocina de Titi</h1>
+    <p>Deliciosos platos caseros en Jacksonville, FL</p>
+</header>
+
+<h2 class="menu-title">Menú Destacado</h2>
+
+<section class="productos">
+    <div class="producto">
+        <img src="https://source.unsplash.com/300x200/?pork" alt="Fricase de cerdo">
+        <h3>Fricase de cerdo</h3>
+        <p>Tamal, congris y ensalada</p>
+        <p class="precio">$15</p>
+    </div>
+    <div class="producto">
+        <img src="https://source.unsplash.com/300x200/?fried-chicken" alt="Pollo frito">
+        <h3>Pollo frito</h3>
+        <p>Congris, ensalada y tamal</p>
+        <p class="precio">$15</p>
+    </div>
+    <div class="producto">
+        <img src="https://source.unsplash.com/300x200/?pork-fried" alt="Masa de cerdo frita">
+        <h3>Masa de cerdo frita</h3>
+        <p>Congris, yuca y ensalada</p>
+        <p class="precio">$15</p>
+    </div>
+    <div class="producto">
+        <img src="https://source.unsplash.com/300x200/?beef" alt="Ropa vieja">
+        <h3>Ropa vieja</h3>
+        <p>Congris, ensalada y plátano maduro frito</p>
+        <p class="precio">$20</p>
+    </div>
+    <div class="producto">
+        <img src="https://source.unsplash.com/300x200/?chicken" alt="Fricase de pollo">
+        <h3>Fricase de pollo</h3>
+        <p>Congris, tamal y ensalada</p>
+        <p class="precio">$15</p>
+    </div>
+    <div class="producto">
+        <img src="https://source.unsplash.com/300x200/?pork-chop" alt="Chuleta de cerdo">
+        <h3>Chuleta de cerdo</h3>
+        <p>Congris, tamal y ensalada</p>
+        <p class="precio">$15</p>
+    </div>
+    <div class="producto">
+        <img src="https://source.unsplash.com/300x200/?steak" alt="Bistec de cerdo">
+        <h3>Bistec de cerdo</h3>
+        <p>Congris, yuca y ensalada</p>
+        <p class="precio">$15</p>
+    </div>
+</section>
+
+<footer>
+    <p>Contáctanos: <strong>813-419-9812</strong></p>
+    <p>Platos disponibles en Jacksonville, FL</p>
+    <p>Síguenos en TikTok: <a href="https://www.tiktok.com/@lacocinadetiti" target="_blank">@lacocinadetiti</a></p>
+</footer>
+
+<a href="https://wa.me/18134199812?text=Hola%20Titi,%20quiero%20hacer%20un%20pedido" class="whatsapp-button" target="_blank">📱 Pedir por WhatsApp</a>
+
+</body>
+</html>
